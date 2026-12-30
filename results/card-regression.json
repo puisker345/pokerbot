@@ -1,0 +1,33 @@
+{
+  "fixture": "Synthetic forced rejection, four opponents; not observed failure frequency.",
+  "candidates": {
+    "9d": {
+      "original": {
+        "opponents": 4,
+        "cards_dealt": 15,
+        "distinct_cards": 9,
+        "hero_showdown_share": 1.0
+      },
+      "corrected": {
+        "opponents": 4,
+        "cards_dealt": 15,
+        "distinct_cards": 15,
+        "hero_showdown_share": 1.0
+      }
+    },
+    "9f": {
+      "original": {
+        "opponents": 4,
+        "cards_dealt": 15,
+        "distinct_cards": 9,
+        "hero_showdown_share": 1.0
+      },
+      "corrected": {
+        "opponents": 4,
+        "cards_dealt": 15,
+        "distinct_cards": 15,
+        "hero_showdown_share": 1.0
+      }
+    }
+  }
+}

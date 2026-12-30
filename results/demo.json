@@ -1,0 +1,27 @@
+{
+  "mode": "fixed-iteration synthetic illustration; not tournament performance",
+  "decision": {
+    "hole": [
+      "Ah",
+      "Kd"
+    ],
+    "board": [
+      "7c",
+      "8d",
+      "9s"
+    ],
+    "opponent_vpip": 0.311111,
+    "equity_iterations": 128,
+    "equity": 0.45703125,
+    "action": {
+      "action": "raise",
+      "amount": 40
+    }
+  },
+  "exhausted_range": {
+    "opponents": 4,
+    "cards_dealt": 15,
+    "distinct_cards": 15,
+    "hero_showdown_share": 1.0
+  }
+}

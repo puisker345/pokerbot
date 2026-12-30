@@ -1,0 +1,128 @@
+{
+  "python": "3.13.15",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "hardware": "Intel Core Ultra 7 256V, 8 logical processors",
+  "deadline_evidence": "User confirms organisers stated 10 ms in person; written local kits differ",
+  "scope": "In-process Agent.act; excludes delivery/transport/startup and on_hand_end. No universal deadline or win-rate claim.",
+  "warmup_hands": 50,
+  "rounds": 2,
+  "hands_per_round": 1000,
+  "round_seeds": [
+    1901,
+    1902
+  ],
+  "candidates": {
+    "9d": {
+      "timings": {
+        "n": 4168,
+        "median_ms": 0.0316,
+        "p95_ms": 3.0982,
+        "p99_ms": 3.2185,
+        "max_ms": 3.9121,
+        "over_10_ms": 0,
+        "over_10_ms_fraction": 0.0,
+        "over_25_ms": 0
+      },
+      "by_street": {
+        "preflop": {
+          "n": 2464,
+          "median_ms": 0.0232,
+          "p95_ms": 0.0481,
+          "p99_ms": 0.0755,
+          "max_ms": 1.6347,
+          "over_10_ms": 0,
+          "over_10_ms_fraction": 0.0,
+          "over_25_ms": 0
+        },
+        "flop": {
+          "n": 867,
+          "median_ms": 3.0498,
+          "p95_ms": 3.1266,
+          "p99_ms": 3.4215,
+          "max_ms": 3.9121,
+          "over_10_ms": 0,
+          "over_10_ms_fraction": 0.0,
+          "over_25_ms": 0
+        },
+        "turn": {
+          "n": 531,
+          "median_ms": 3.054,
+          "p95_ms": 3.1571,
+          "p99_ms": 3.3987,
+          "max_ms": 3.8482,
+          "over_10_ms": 0,
+          "over_10_ms_fraction": 0.0,
+          "over_25_ms": 0
+        },
+        "river": {
+          "n": 306,
+          "median_ms": 3.0574,
+          "p95_ms": 3.1321,
+          "p99_ms": 3.3398,
+          "max_ms": 3.5252,
+          "over_10_ms": 0,
+          "over_10_ms_fraction": 0.0,
+          "over_25_ms": 0
+        }
+      },
+      "caught_exceptions": 0,
+      "illegal_returns": 0
+    },
+    "9f": {
+      "timings": {
+        "n": 4060,
+        "median_ms": 0.0454,
+        "p95_ms": 3.1373,
+        "p99_ms": 3.438,
+        "max_ms": 5.5231,
+        "over_10_ms": 0,
+        "over_10_ms_fraction": 0.0,
+        "over_25_ms": 0
+      },
+      "by_street": {
+        "preflop": {
+          "n": 2448,
+          "median_ms": 0.0275,
+          "p95_ms": 0.0682,
+          "p99_ms": 0.2083,
+          "max_ms": 4.001,
+          "over_10_ms": 0,
+          "over_10_ms_fraction": 0.0,
+          "over_25_ms": 0
+        },
+        "flop": {
+          "n": 845,
+          "median_ms": 3.0692,
+          "p95_ms": 3.2593,
+          "p99_ms": 3.8678,
+          "max_ms": 4.6752,
+          "over_10_ms": 0,
+          "over_10_ms_fraction": 0.0,
+          "over_25_ms": 0
+        },
+        "turn": {
+          "n": 511,
+          "median_ms": 3.0817,
+          "p95_ms": 3.301,
+          "p99_ms": 4.1372,
+          "max_ms": 5.5231,
+          "over_10_ms": 0,
+          "over_10_ms_fraction": 0.0,
+          "over_25_ms": 0
+        },
+        "river": {
+          "n": 256,
+          "median_ms": 3.091,
+          "p95_ms": 3.2427,
+          "p99_ms": 3.6836,
+          "max_ms": 4.6261,
+          "over_10_ms": 0,
+          "over_10_ms_fraction": 0.0,
+          "over_25_ms": 0
+        }
+      },
+      "caught_exceptions": 0,
+      "illegal_returns": 0
+    }
+  }
+}

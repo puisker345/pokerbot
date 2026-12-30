@@ -1,0 +1,22 @@
+{
+  "variant": "9f",
+  "mode": "fixed-iteration in-process; no deadline enforcement",
+  "seed": 42,
+  "hands": 100,
+  "equity_iterations": 64,
+  "betting": "no_limit",
+  "decisions": 182,
+  "internal_decision_exceptions": 0,
+  "illegal_returns": 0,
+  "chips_all_seats": [
+    26964,
+    12254,
+    -30149,
+    -2794,
+    -8568,
+    -33579,
+    -24675,
+    60547
+  ],
+  "interpretation": "Synthetic smoke example against house bots; not a strength estimate."
+}

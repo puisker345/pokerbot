@@ -1,0 +1,72 @@
+{
+  "basis": "User-provided sources",
+  "default": "Corrected 9f, a later available candidate; not a verified final submission or strongest policy",
+  "historical_submission": "Uncertain between 9d and 9f; multiple variants played",
+  "deadline": {
+    "ms": 10,
+    "basis": "User confirms organisers stated this in person; another local kit archive says 25 ms"
+  },
+  "redistribution": "User confirms redistribution permission for supplied bot, kit and assets",
+  "preserved_files": [
+    {
+      "path": "history/originals/bot_v9d.py",
+      "sha256": "0e32183b6237b00920148e7beba7f484e39f172f36a8fcad48b613eca26978a6"
+    },
+    {
+      "path": "history/originals/bot_v9f.py",
+      "sha256": "7e3b693f000c829d6e52436f8973a27d0ab858858f42979c3320247933cc2b7a"
+    },
+    {
+      "path": "third_party/pokerbots_kit/bot.py",
+      "sha256": "ceb556b6a2400a6b15872887c239e0af9666e38c2ba52772f3cf73ea3e848da5"
+    },
+    {
+      "path": "third_party/pokerbots_kit/engine/__init__.py",
+      "sha256": "6cf00fea48ae50f3523fc4b2fd2341219c05da4359bfabe160d2ec6915e576a6"
+    },
+    {
+      "path": "third_party/pokerbots_kit/engine/bot_runner.py",
+      "sha256": "2be056d363f56b7f22a2065c68460a409934d18a119550e777543dc248df4d81"
+    },
+    {
+      "path": "third_party/pokerbots_kit/engine/cards.py",
+      "sha256": "5f9ea3b912d580c7b0cd923a681bb1a52c1079d48b2489736b49c58b538b5370"
+    },
+    {
+      "path": "third_party/pokerbots_kit/engine/game.py",
+      "sha256": "a55013f8453805d5e4d7fd5294bc31c003c83cbfd549191a11ac815553946533"
+    },
+    {
+      "path": "third_party/pokerbots_kit/engine/icm.py",
+      "sha256": "90618de4a262ebd9c30303e4002c726f68351c0f59b2c2a2d43be7ddf2de2986"
+    },
+    {
+      "path": "third_party/pokerbots_kit/engine/players.py",
+      "sha256": "43ec0ded2f4ffefde7693b0b59a1a41c77bb3b6ebec20e1d7856e6fdbc133974"
+    },
+    {
+      "path": "third_party/pokerbots_kit/examples/calling_station.py",
+      "sha256": "395b7ad6e6e788cb3ba2ecd50e6697ab7cd746db0d70f0da977862a2cb85faad"
+    },
+    {
+      "path": "third_party/pokerbots_kit/examples/random_bot.py",
+      "sha256": "fa99637af4a5b5e4d8ed9f6eb33bc92cab545838cab21bfceedabcbe6a3b2b28"
+    },
+    {
+      "path": "third_party/pokerbots_kit/examples/tight_aggressive.py",
+      "sha256": "34caacc60a3fab81b3484e87cae869453cf79854028d6d60d798e627753a3583"
+    },
+    {
+      "path": "third_party/pokerbots_kit/fetch_hands.py",
+      "sha256": "2459a6ea81db29de1e038c5b37bb2ea3d14ab80e9bc9dedbcc229220bf21aa16"
+    },
+    {
+      "path": "third_party/pokerbots_kit/local_sim.py",
+      "sha256": "416c308a3f91e87281949fbb083186df2a9a0eadfbee73756c38b3d5406fb69f"
+    },
+    {
+      "path": "third_party/pokerbots_kit/README.md",
+      "sha256": "3c210d977173f88893c25c9733bf7819bc4ba3e953493521aa4884be20814f8c"
+    }
+  ]
+}

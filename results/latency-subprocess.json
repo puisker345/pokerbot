@@ -1,0 +1,48 @@
+{
+  "mode": "subprocess",
+  "python": "3.13.15",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 189 Stepping 1, GenuineIntel",
+  "logical_cpus": 8,
+  "hardware_note": "Intel Core Ultra 7 256V",
+  "hands_per_round": 1000,
+  "rounds": 1,
+  "first_seed": 1903,
+  "variant": null,
+  "deadline_ms": 10,
+  "candidates": {
+    "9d": {
+      "decisions": 1985,
+      "median_ms": 0.1464,
+      "p95_ms": 3.1989,
+      "p99_ms": 3.2603,
+      "max_ms": 3.5209,
+      "over_10_ms": 0,
+      "over_10_ms_fraction": 0.0,
+      "decisions_requested": 1985,
+      "kit_timeouts": 0,
+      "kit_errors": 0,
+      "bank_out_calls": 0,
+      "dead_or_load_error": false,
+      "source_sha256": "ebc4d8e701c374fad502ee8a7741cb0ce5f28048834d1f9293177eec75b1c527"
+    },
+    "9f": {
+      "decisions": 1901,
+      "median_ms": 0.1414,
+      "p95_ms": 3.2051,
+      "p99_ms": 3.2936,
+      "max_ms": 3.6424,
+      "over_10_ms": 0,
+      "over_10_ms_fraction": 0.0,
+      "decisions_requested": 1901,
+      "kit_timeouts": 0,
+      "kit_errors": 0,
+      "bank_out_calls": 0,
+      "dead_or_load_error": false,
+      "source_sha256": "8a5da4043ec883a42d4b9c44221984da5d20099b563f2c629089a407cacf6a9e"
+    }
+  },
+  "warmup_hands": 0,
+  "scope": "Unmodified kit JSON/pipe/queue path at 10 ms and 10 s per table; setup separate. House RNGs are not seeded in the child.",
+  "interpretation": "Machine/load-dependent functional latency sample; no universal compliance, speedup or win-rate claim."
+}

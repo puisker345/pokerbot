@@ -1,0 +1,41 @@
+{
+  "scope": "Unmodified supplied-kit SubprocessPlayer at 10 ms per act and 10 s bank. Includes JSON/thread/pipe scheduling; setup separate. Timing is machine/load dependent, not competition compliance proof.",
+  "hands_per_candidate": 1000,
+  "rounds": 1,
+  "seed": 1903,
+  "warmup": "No separate warmup; first table decision included.",
+  "candidates": {
+    "9d": {
+      "decisions": 1949,
+      "timeouts": 1,
+      "errors": 0,
+      "max_ms": 30.618,
+      "avg_ms": 1.335,
+      "bank_out": 0,
+      "measured_calls": 1949,
+      "median_ms": 0.2558,
+      "p95_ms": 3.4417,
+      "p99_ms": 3.7901,
+      "observed_over_10_ms": 3,
+      "dead_at_end": false,
+      "load_error": false,
+      "hands": 1000
+    },
+    "9f": {
+      "decisions": 1904,
+      "timeouts": 0,
+      "errors": 0,
+      "max_ms": 4.985,
+      "avg_ms": 1.308,
+      "bank_out": 0,
+      "measured_calls": 1904,
+      "median_ms": 0.2997,
+      "p95_ms": 3.461,
+      "p99_ms": 3.6328,
+      "observed_over_10_ms": 0,
+      "dead_at_end": false,
+      "load_error": false,
+      "hands": 1000
+    }
+  }
+}

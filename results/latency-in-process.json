@@ -1,0 +1,118 @@
+{
+  "mode": "in-process",
+  "python": "3.13.15",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 189 Stepping 1, GenuineIntel",
+  "logical_cpus": 8,
+  "hardware_note": "Intel Core Ultra 7 256V",
+  "hands_per_round": 1000,
+  "rounds": 2,
+  "first_seed": 1901,
+  "variant": null,
+  "deadline_ms": 10,
+  "candidates": {
+    "9d": {
+      "decisions": 3774,
+      "median_ms": 0.0235,
+      "p95_ms": 3.0541,
+      "p99_ms": 3.0735,
+      "max_ms": 3.2699,
+      "over_10_ms": 0,
+      "over_10_ms_fraction": 0.0,
+      "internal_decision_exceptions": 0,
+      "illegal_returns": 0,
+      "by_street": {
+        "preflop": {
+          "decisions": 2355,
+          "median_ms": 0.0207,
+          "p95_ms": 0.0292,
+          "p99_ms": 0.0373,
+          "max_ms": 0.3288,
+          "over_10_ms": 0,
+          "over_10_ms_fraction": 0.0
+        },
+        "flop": {
+          "decisions": 636,
+          "median_ms": 3.0402,
+          "p95_ms": 3.0614,
+          "p99_ms": 3.106,
+          "max_ms": 3.201,
+          "over_10_ms": 0,
+          "over_10_ms_fraction": 0.0
+        },
+        "turn": {
+          "decisions": 471,
+          "median_ms": 3.0426,
+          "p95_ms": 3.0632,
+          "p99_ms": 3.0908,
+          "max_ms": 3.2699,
+          "over_10_ms": 0,
+          "over_10_ms_fraction": 0.0
+        },
+        "river": {
+          "decisions": 312,
+          "median_ms": 3.0438,
+          "p95_ms": 3.0645,
+          "p99_ms": 3.1257,
+          "max_ms": 3.1756,
+          "over_10_ms": 0,
+          "over_10_ms_fraction": 0.0
+        }
+      },
+      "source_sha256": "ebc4d8e701c374fad502ee8a7741cb0ce5f28048834d1f9293177eec75b1c527"
+    },
+    "9f": {
+      "decisions": 3779,
+      "median_ms": 0.0262,
+      "p95_ms": 3.0577,
+      "p99_ms": 3.1038,
+      "max_ms": 20.7764,
+      "over_10_ms": 2,
+      "over_10_ms_fraction": 0.0005292405398253506,
+      "internal_decision_exceptions": 0,
+      "illegal_returns": 0,
+      "by_street": {
+        "preflop": {
+          "decisions": 2329,
+          "median_ms": 0.022,
+          "p95_ms": 0.0355,
+          "p99_ms": 0.0739,
+          "max_ms": 0.436,
+          "over_10_ms": 0,
+          "over_10_ms_fraction": 0.0
+        },
+        "flop": {
+          "decisions": 651,
+          "median_ms": 3.0422,
+          "p95_ms": 3.0696,
+          "p99_ms": 3.2278,
+          "max_ms": 20.7764,
+          "over_10_ms": 1,
+          "over_10_ms_fraction": 0.0015360983102918587
+        },
+        "turn": {
+          "decisions": 479,
+          "median_ms": 3.0438,
+          "p95_ms": 3.0802,
+          "p99_ms": 3.22,
+          "max_ms": 10.1041,
+          "over_10_ms": 1,
+          "over_10_ms_fraction": 0.0020876826722338203
+        },
+        "river": {
+          "decisions": 320,
+          "median_ms": 3.0466,
+          "p95_ms": 3.0725,
+          "p99_ms": 3.1607,
+          "max_ms": 3.5067,
+          "over_10_ms": 0,
+          "over_10_ms_fraction": 0.0
+        }
+      },
+      "source_sha256": "8a5da4043ec883a42d4b9c44221984da5d20099b563f2c629089a407cacf6a9e"
+    }
+  },
+  "warmup_hands": 50,
+  "scope": "Agent.act only; excludes setup, transport and hand-end learning. No hard deadline enforced.",
+  "interpretation": "Machine/load-dependent functional latency sample; no universal compliance, speedup or win-rate claim."
+}
